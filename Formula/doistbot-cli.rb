@@ -2,9 +2,9 @@ class DoistbotCli < Formula
   desc "Local self-review CLI for Doistbot"
   homepage "https://github.com/todoist/doistbot-app"
   # doistbot-cli-tarball-url
-  url "https://registry.npmjs.org/@todoist/doistbot-cli/-/doistbot-cli-1.0.18.tgz"
+  url "https://registry.npmjs.org/@todoist/doistbot-cli/-/doistbot-cli-1.0.19.tgz"
   # doistbot-cli-tarball-sha256
-  sha256 "66a5a2754da08b5ca623148f5cab9aad165634b46e5492593ce5c6a6d13c4854"
+  sha256 "cbbf5559f4ea73e500958ad655aacad0c1be024ac1a6dac03309ca00c0453ce1"
   license "UNLICENSED"
 
   depends_on "node"
